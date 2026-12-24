@@ -1,6 +1,7 @@
 {
-	"pack": {
-		"pack_format": 3,
-		"description": "Tweakeroo resources"
-	}
+   "pack":
+   {
+      "pack_format": 3,
+      "description": "Tweakeroo Continuous Resources"
+   }
 }
